@@ -652,6 +652,33 @@
       "type": "bitmap"
     },
     {
+      "ascent": 8,
+      "chars": [
+        "ꗰ"
+      ],
+      "file": "reallyworld:font/exzort.png",
+      "height": 10,
+      "type": "bitmap"
+    },
+    {
+      "ascent": 8,
+      "chars": [
+        "ꗱ"
+      ],
+      "file": "reallyworld:font/casper.png",
+      "height": 10,
+      "type": "bitmap"
+    },
+    {
+      "ascent": 8,
+      "chars": [
+        "ꗲ"
+      ],
+      "file": "reallyworld:font/mvp.png",
+      "height": 10,
+      "type": "bitmap"
+    },
+    {
       "ascent": -32768,
       "chars": [
         "ꈁ"
