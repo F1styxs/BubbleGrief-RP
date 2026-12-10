@@ -81,6 +81,21 @@
       "type": "single",
       "resource": "modelengine:entity/grinch_minion",
       "sprite": "modelengine:entity/grinch_minion"
+    },
+    {
+      "type": "single",
+      "resource": "modelengine:entity/gift_box_blue",
+      "sprite": "modelengine:entity/gift_box_blue"
+    },
+    {
+      "type": "single",
+      "resource": "modelengine:entity/gift_box_green",
+      "sprite": "modelengine:entity/gift_box_green"
+    },
+    {
+      "type": "single",
+      "resource": "modelengine:entity/gift_box_red",
+      "sprite": "modelengine:entity/gift_box_red"
     }
   ]
 }

@@ -2204,187 +2204,367 @@
     },
     {
       "predicate": {
-        "custom_model_data": 850
+        "custom_model_data": 881
       },
       "model": "modelengine:gift_box/bow"
     },
     {
       "predicate": {
-        "custom_model_data": 851
+        "custom_model_data": 882
       },
       "model": "modelengine:gift_box/bow/1"
     },
     {
       "predicate": {
-        "custom_model_data": 852
+        "custom_model_data": 883
       },
       "model": "modelengine:gift_box/bow/2"
     },
     {
       "predicate": {
-        "custom_model_data": 853
+        "custom_model_data": 884
       },
       "model": "modelengine:gift_box/gift_main"
     },
     {
       "predicate": {
-        "custom_model_data": 854
+        "custom_model_data": 885
+      },
+      "model": "modelengine:gift_box_blue/bow"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 886
+      },
+      "model": "modelengine:gift_box_blue/bow/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 887
+      },
+      "model": "modelengine:gift_box_blue/bow/2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 888
+      },
+      "model": "modelengine:gift_box_blue/gift_main"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 889
+      },
+      "model": "modelengine:gift_box_green/bow"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 890
+      },
+      "model": "modelengine:gift_box_green/bow/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 891
+      },
+      "model": "modelengine:gift_box_green/bow/2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 892
+      },
+      "model": "modelengine:gift_box_green/gift_main"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 893
+      },
+      "model": "modelengine:gift_box_red/bow"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 894
+      },
+      "model": "modelengine:gift_box_red/bow/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 895
+      },
+      "model": "modelengine:gift_box_red/bow/2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 896
+      },
+      "model": "modelengine:gift_box_red/gift_main"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 897
       },
       "model": "modelengine:grinch/body"
     },
     {
       "predicate": {
-        "custom_model_data": 855
+        "custom_model_data": 898
+      },
+      "model": "modelengine:grinch/candy_cane"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 899
+      },
+      "model": "modelengine:grinch/candy_cane/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 900
+      },
+      "model": "modelengine:grinch/candy_cane/2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 901
+      },
+      "model": "modelengine:grinch/candy_cane/3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 902
+      },
+      "model": "modelengine:grinch/candy_cane/4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 903
       },
       "model": "modelengine:grinch/hat"
     },
     {
       "predicate": {
-        "custom_model_data": 856
+        "custom_model_data": 904
       },
       "model": "modelengine:grinch/hat_tip"
     },
     {
       "predicate": {
-        "custom_model_data": 857
+        "custom_model_data": 905
       },
       "model": "modelengine:grinch/hat_tip/1"
     },
     {
       "predicate": {
-        "custom_model_data": 858
+        "custom_model_data": 906
       },
       "model": "modelengine:grinch/head"
     },
     {
       "predicate": {
-        "custom_model_data": 859
+        "custom_model_data": 907
       },
       "model": "modelengine:grinch/head/1"
     },
     {
       "predicate": {
-        "custom_model_data": 860
+        "custom_model_data": 908
       },
       "model": "modelengine:grinch/head/2"
     },
     {
       "predicate": {
-        "custom_model_data": 861
+        "custom_model_data": 909
+      },
+      "model": "modelengine:grinch/head/3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 910
+      },
+      "model": "modelengine:grinch/head/4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 911
       },
       "model": "modelengine:grinch/left_arm"
     },
     {
       "predicate": {
-        "custom_model_data": 862
+        "custom_model_data": 912
       },
       "model": "modelengine:grinch/left_leg"
     },
     {
       "predicate": {
-        "custom_model_data": 863
+        "custom_model_data": 913
       },
       "model": "modelengine:grinch/pompom"
     },
     {
       "predicate": {
-        "custom_model_data": 864
+        "custom_model_data": 914
       },
       "model": "modelengine:grinch/right_arm"
     },
     {
       "predicate": {
-        "custom_model_data": 865
+        "custom_model_data": 915
       },
       "model": "modelengine:grinch/right_leg"
     },
     {
       "predicate": {
-        "custom_model_data": 866
+        "custom_model_data": 916
       },
       "model": "modelengine:grinch_minion/body"
     },
     {
       "predicate": {
-        "custom_model_data": 867
+        "custom_model_data": 917
       },
-      "model": "modelengine:grinch_minion/gift_carry"
+      "model": "modelengine:grinch_minion/gift_common"
     },
     {
       "predicate": {
-        "custom_model_data": 868
+        "custom_model_data": 918
       },
-      "model": "modelengine:grinch_minion/gift_carry/1"
+      "model": "modelengine:grinch_minion/gift_common/1"
     },
     {
       "predicate": {
-        "custom_model_data": 869
+        "custom_model_data": 919
       },
-      "model": "modelengine:grinch_minion/gift_carry/2"
+      "model": "modelengine:grinch_minion/gift_common/2"
     },
     {
       "predicate": {
-        "custom_model_data": 870
+        "custom_model_data": 920
+      },
+      "model": "modelengine:grinch_minion/gift_epic"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 921
+      },
+      "model": "modelengine:grinch_minion/gift_epic/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 922
+      },
+      "model": "modelengine:grinch_minion/gift_epic/2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 923
+      },
+      "model": "modelengine:grinch_minion/gift_legendary"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 924
+      },
+      "model": "modelengine:grinch_minion/gift_legendary/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 925
+      },
+      "model": "modelengine:grinch_minion/gift_legendary/2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 926
+      },
+      "model": "modelengine:grinch_minion/gift_rare"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 927
+      },
+      "model": "modelengine:grinch_minion/gift_rare/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 928
+      },
+      "model": "modelengine:grinch_minion/gift_rare/2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 929
       },
       "model": "modelengine:grinch_minion/hat"
     },
     {
       "predicate": {
-        "custom_model_data": 871
+        "custom_model_data": 930
       },
       "model": "modelengine:grinch_minion/hat_tip"
     },
     {
       "predicate": {
-        "custom_model_data": 872
+        "custom_model_data": 931
       },
       "model": "modelengine:grinch_minion/hat_tip/1"
     },
     {
       "predicate": {
-        "custom_model_data": 873
+        "custom_model_data": 932
       },
       "model": "modelengine:grinch_minion/head"
     },
     {
       "predicate": {
-        "custom_model_data": 874
+        "custom_model_data": 933
       },
       "model": "modelengine:grinch_minion/head/1"
     },
     {
       "predicate": {
-        "custom_model_data": 875
+        "custom_model_data": 934
       },
       "model": "modelengine:grinch_minion/head/2"
     },
     {
       "predicate": {
-        "custom_model_data": 876
+        "custom_model_data": 935
+      },
+      "model": "modelengine:grinch_minion/head/3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 936
+      },
+      "model": "modelengine:grinch_minion/head/4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 937
       },
       "model": "modelengine:grinch_minion/left_arm"
     },
     {
       "predicate": {
-        "custom_model_data": 877
+        "custom_model_data": 938
       },
       "model": "modelengine:grinch_minion/left_leg"
     },
     {
       "predicate": {
-        "custom_model_data": 878
+        "custom_model_data": 939
       },
       "model": "modelengine:grinch_minion/pompom"
     },
     {
       "predicate": {
-        "custom_model_data": 879
+        "custom_model_data": 940
       },
       "model": "modelengine:grinch_minion/right_arm"
     },
     {
       "predicate": {
-        "custom_model_data": 880
+        "custom_model_data": 941
       },
       "model": "modelengine:grinch_minion/right_leg"
     }
