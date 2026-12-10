@@ -1001,6 +1001,51 @@
       "file": "reallyworld:gui/gui_bg_market.png",
       "height": 256,
       "type": "bitmap"
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:custom/grinch_event_bar.png",
+      "ascent": 17,
+      "height": 52,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:custom/grinch_boss_bar.png",
+      "ascent": 17,
+      "height": 52,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:custom/grinch_hud_bar.png",
+      "ascent": 14,
+      "height": 22,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:custom/grinch_gift_icon.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:custom/grinch_minion_icon.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": [
+        ""
+      ]
     }
   ]
 }
