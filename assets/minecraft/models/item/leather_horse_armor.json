@@ -2204,369 +2204,477 @@
     },
     {
       "predicate": {
-        "custom_model_data": 881
+        "custom_model_data": 850
       },
       "model": "modelengine:gift_box/bow"
     },
     {
       "predicate": {
-        "custom_model_data": 882
+        "custom_model_data": 851
       },
       "model": "modelengine:gift_box/bow/1"
     },
     {
       "predicate": {
-        "custom_model_data": 883
+        "custom_model_data": 852
       },
       "model": "modelengine:gift_box/bow/2"
     },
     {
       "predicate": {
-        "custom_model_data": 884
+        "custom_model_data": 853
       },
       "model": "modelengine:gift_box/gift_main"
     },
     {
       "predicate": {
-        "custom_model_data": 885
+        "custom_model_data": 854
       },
       "model": "modelengine:gift_box_blue/bow"
     },
     {
       "predicate": {
-        "custom_model_data": 886
+        "custom_model_data": 855
       },
       "model": "modelengine:gift_box_blue/bow/1"
     },
     {
       "predicate": {
-        "custom_model_data": 887
+        "custom_model_data": 856
       },
       "model": "modelengine:gift_box_blue/bow/2"
     },
     {
       "predicate": {
-        "custom_model_data": 888
+        "custom_model_data": 857
       },
       "model": "modelengine:gift_box_blue/gift_main"
     },
     {
       "predicate": {
-        "custom_model_data": 889
+        "custom_model_data": 858
       },
       "model": "modelengine:gift_box_green/bow"
     },
     {
       "predicate": {
-        "custom_model_data": 890
+        "custom_model_data": 859
       },
       "model": "modelengine:gift_box_green/bow/1"
     },
     {
       "predicate": {
-        "custom_model_data": 891
+        "custom_model_data": 860
       },
       "model": "modelengine:gift_box_green/bow/2"
     },
     {
       "predicate": {
-        "custom_model_data": 892
+        "custom_model_data": 861
       },
       "model": "modelengine:gift_box_green/gift_main"
     },
     {
       "predicate": {
-        "custom_model_data": 893
+        "custom_model_data": 862
       },
       "model": "modelengine:gift_box_red/bow"
     },
     {
       "predicate": {
-        "custom_model_data": 894
+        "custom_model_data": 863
       },
       "model": "modelengine:gift_box_red/bow/1"
     },
     {
       "predicate": {
-        "custom_model_data": 895
+        "custom_model_data": 864
       },
       "model": "modelengine:gift_box_red/bow/2"
     },
     {
       "predicate": {
-        "custom_model_data": 896
+        "custom_model_data": 865
       },
       "model": "modelengine:gift_box_red/gift_main"
     },
     {
       "predicate": {
-        "custom_model_data": 897
+        "custom_model_data": 866
       },
       "model": "modelengine:grinch/body"
     },
     {
       "predicate": {
-        "custom_model_data": 898
+        "custom_model_data": 867
       },
       "model": "modelengine:grinch/candy_cane"
     },
     {
       "predicate": {
-        "custom_model_data": 899
+        "custom_model_data": 868
       },
       "model": "modelengine:grinch/candy_cane/1"
     },
     {
       "predicate": {
-        "custom_model_data": 900
+        "custom_model_data": 869
       },
       "model": "modelengine:grinch/candy_cane/2"
     },
     {
       "predicate": {
-        "custom_model_data": 901
+        "custom_model_data": 870
       },
       "model": "modelengine:grinch/candy_cane/3"
     },
     {
       "predicate": {
-        "custom_model_data": 902
+        "custom_model_data": 871
       },
       "model": "modelengine:grinch/candy_cane/4"
     },
     {
       "predicate": {
-        "custom_model_data": 903
+        "custom_model_data": 872
+      },
+      "model": "modelengine:grinch/candy_cane/5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 873
+      },
+      "model": "modelengine:grinch/candy_cane/6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 874
       },
       "model": "modelengine:grinch/hat"
     },
     {
       "predicate": {
-        "custom_model_data": 904
+        "custom_model_data": 875
       },
       "model": "modelengine:grinch/hat_tip"
     },
     {
       "predicate": {
-        "custom_model_data": 905
+        "custom_model_data": 876
       },
       "model": "modelengine:grinch/hat_tip/1"
     },
     {
       "predicate": {
-        "custom_model_data": 906
+        "custom_model_data": 877
       },
       "model": "modelengine:grinch/head"
     },
     {
       "predicate": {
-        "custom_model_data": 907
+        "custom_model_data": 878
       },
       "model": "modelengine:grinch/head/1"
     },
     {
       "predicate": {
-        "custom_model_data": 908
+        "custom_model_data": 879
       },
       "model": "modelengine:grinch/head/2"
     },
     {
       "predicate": {
-        "custom_model_data": 909
+        "custom_model_data": 880
       },
       "model": "modelengine:grinch/head/3"
     },
     {
       "predicate": {
-        "custom_model_data": 910
+        "custom_model_data": 942
       },
       "model": "modelengine:grinch/head/4"
     },
     {
       "predicate": {
-        "custom_model_data": 911
+        "custom_model_data": 943
       },
       "model": "modelengine:grinch/left_arm"
     },
     {
       "predicate": {
-        "custom_model_data": 912
+        "custom_model_data": 944
       },
       "model": "modelengine:grinch/left_leg"
     },
     {
       "predicate": {
-        "custom_model_data": 913
+        "custom_model_data": 945
       },
       "model": "modelengine:grinch/pompom"
     },
     {
       "predicate": {
-        "custom_model_data": 914
+        "custom_model_data": 946
       },
       "model": "modelengine:grinch/right_arm"
     },
     {
       "predicate": {
-        "custom_model_data": 915
+        "custom_model_data": 947
       },
       "model": "modelengine:grinch/right_leg"
     },
     {
       "predicate": {
-        "custom_model_data": 916
+        "custom_model_data": 948
+      },
+      "model": "modelengine:grinch/snow_mound"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 949
+      },
+      "model": "modelengine:grinch/snow_mound/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 950
+      },
+      "model": "modelengine:grinch/snow_mound/2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 951
+      },
+      "model": "modelengine:grinch/snow_mound/3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 952
+      },
+      "model": "modelengine:grinch/snow_mound/4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 953
+      },
+      "model": "modelengine:grinch/snow_mound/5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 954
+      },
+      "model": "modelengine:grinch/snow_mound/6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 955
+      },
+      "model": "modelengine:grinch/snow_mound/7"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 956
       },
       "model": "modelengine:grinch_minion/body"
     },
     {
       "predicate": {
-        "custom_model_data": 917
+        "custom_model_data": 957
       },
       "model": "modelengine:grinch_minion/gift_common"
     },
     {
       "predicate": {
-        "custom_model_data": 918
+        "custom_model_data": 958
       },
       "model": "modelengine:grinch_minion/gift_common/1"
     },
     {
       "predicate": {
-        "custom_model_data": 919
+        "custom_model_data": 959
       },
       "model": "modelengine:grinch_minion/gift_common/2"
     },
     {
       "predicate": {
-        "custom_model_data": 920
+        "custom_model_data": 960
       },
       "model": "modelengine:grinch_minion/gift_epic"
     },
     {
       "predicate": {
-        "custom_model_data": 921
+        "custom_model_data": 961
       },
       "model": "modelengine:grinch_minion/gift_epic/1"
     },
     {
       "predicate": {
-        "custom_model_data": 922
+        "custom_model_data": 962
       },
       "model": "modelengine:grinch_minion/gift_epic/2"
     },
     {
       "predicate": {
-        "custom_model_data": 923
+        "custom_model_data": 963
       },
       "model": "modelengine:grinch_minion/gift_legendary"
     },
     {
       "predicate": {
-        "custom_model_data": 924
+        "custom_model_data": 964
       },
       "model": "modelengine:grinch_minion/gift_legendary/1"
     },
     {
       "predicate": {
-        "custom_model_data": 925
+        "custom_model_data": 965
       },
       "model": "modelengine:grinch_minion/gift_legendary/2"
     },
     {
       "predicate": {
-        "custom_model_data": 926
+        "custom_model_data": 966
       },
       "model": "modelengine:grinch_minion/gift_rare"
     },
     {
       "predicate": {
-        "custom_model_data": 927
+        "custom_model_data": 967
       },
       "model": "modelengine:grinch_minion/gift_rare/1"
     },
     {
       "predicate": {
-        "custom_model_data": 928
+        "custom_model_data": 968
       },
       "model": "modelengine:grinch_minion/gift_rare/2"
     },
     {
       "predicate": {
-        "custom_model_data": 929
+        "custom_model_data": 969
       },
       "model": "modelengine:grinch_minion/hat"
     },
     {
       "predicate": {
-        "custom_model_data": 930
+        "custom_model_data": 970
       },
       "model": "modelengine:grinch_minion/hat_tip"
     },
     {
       "predicate": {
-        "custom_model_data": 931
+        "custom_model_data": 971
       },
       "model": "modelengine:grinch_minion/hat_tip/1"
     },
     {
       "predicate": {
-        "custom_model_data": 932
+        "custom_model_data": 972
       },
       "model": "modelengine:grinch_minion/head"
     },
     {
       "predicate": {
-        "custom_model_data": 933
+        "custom_model_data": 973
       },
       "model": "modelengine:grinch_minion/head/1"
     },
     {
       "predicate": {
-        "custom_model_data": 934
+        "custom_model_data": 974
       },
       "model": "modelengine:grinch_minion/head/2"
     },
     {
       "predicate": {
-        "custom_model_data": 935
+        "custom_model_data": 975
       },
       "model": "modelengine:grinch_minion/head/3"
     },
     {
       "predicate": {
-        "custom_model_data": 936
+        "custom_model_data": 976
       },
       "model": "modelengine:grinch_minion/head/4"
     },
     {
       "predicate": {
-        "custom_model_data": 937
+        "custom_model_data": 977
       },
       "model": "modelengine:grinch_minion/left_arm"
     },
     {
       "predicate": {
-        "custom_model_data": 938
+        "custom_model_data": 978
       },
       "model": "modelengine:grinch_minion/left_leg"
     },
     {
       "predicate": {
-        "custom_model_data": 939
+        "custom_model_data": 979
       },
       "model": "modelengine:grinch_minion/pompom"
     },
     {
       "predicate": {
-        "custom_model_data": 940
+        "custom_model_data": 980
       },
       "model": "modelengine:grinch_minion/right_arm"
     },
     {
       "predicate": {
-        "custom_model_data": 941
+        "custom_model_data": 981
       },
       "model": "modelengine:grinch_minion/right_leg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 982
+      },
+      "model": "modelengine:grinch_minion/snow_mound"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 983
+      },
+      "model": "modelengine:grinch_minion/snow_mound/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 984
+      },
+      "model": "modelengine:grinch_minion/snow_mound/2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 985
+      },
+      "model": "modelengine:grinch_minion/snow_mound/3"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 986
+      },
+      "model": "modelengine:grinch_minion/snow_mound/4"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 987
+      },
+      "model": "modelengine:grinch_minion/snow_mound/5"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 988
+      },
+      "model": "modelengine:grinch_minion/snow_mound/6"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 989
+      },
+      "model": "modelengine:grinch_minion/snow_mound/7"
     }
   ],
   "parent": "minecraft:item/generated",
