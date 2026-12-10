@@ -29,6 +29,409 @@
       },
       {
         "model": {
+          "model": "modelengine:gift_box/bow",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 850
+      },
+      {
+        "model": {
+          "model": "modelengine:gift_box/bow/1",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 851
+      },
+      {
+        "model": {
+          "model": "modelengine:gift_box/bow/2",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 852
+      },
+      {
+        "model": {
+          "model": "modelengine:gift_box/gift_main",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 853
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch/body",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 854
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch/hat",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 855
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch/hat_tip",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 856
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch/hat_tip/1",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 857
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch/head",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 858
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch/head/1",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 859
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch/head/2",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 860
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch/left_arm",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 861
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch/left_leg",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 862
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch/pompom",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 863
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch/right_arm",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 864
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch/right_leg",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 865
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/body",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 866
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/gift_carry",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 867
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/gift_carry/1",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 868
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/gift_carry/2",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 869
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/hat",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 870
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/hat_tip",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 871
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/hat_tip/1",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 872
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/head",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 873
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/head/1",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 874
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/head/2",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 875
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/left_arm",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 876
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/left_leg",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 877
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/pompom",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 878
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/right_arm",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 879
+      },
+      {
+        "model": {
+          "model": "modelengine:grinch_minion/right_leg",
+          "tints": [
+            {
+              "default": -1,
+              "type": "minecraft:dye"
+            }
+          ],
+          "type": "minecraft:model"
+        },
+        "threshold": 880
+      },
+      {
+        "model": {
           "model": "modelengine16:ancient_guardian/head",
           "tints": [
             {

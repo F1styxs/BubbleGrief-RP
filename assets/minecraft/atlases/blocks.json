@@ -66,6 +66,21 @@
       "type": "single",
       "resource": "minecraft:entity/void_collapse",
       "sprite": "minecraft:entity/void_collapse"
+    },
+    {
+      "type": "single",
+      "resource": "modelengine:entity/gift_box",
+      "sprite": "modelengine:entity/gift_box"
+    },
+    {
+      "type": "single",
+      "resource": "modelengine:entity/grinch",
+      "sprite": "modelengine:entity/grinch"
+    },
+    {
+      "type": "single",
+      "resource": "modelengine:entity/grinch_minion",
+      "sprite": "modelengine:entity/grinch_minion"
     }
   ]
 }

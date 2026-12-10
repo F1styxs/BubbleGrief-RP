@@ -2201,6 +2201,192 @@
         "custom_model_data": 830
       },
       "model": "modelengine:growgarden/bone"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 850
+      },
+      "model": "modelengine:gift_box/bow"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 851
+      },
+      "model": "modelengine:gift_box/bow/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 852
+      },
+      "model": "modelengine:gift_box/bow/2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 853
+      },
+      "model": "modelengine:gift_box/gift_main"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 854
+      },
+      "model": "modelengine:grinch/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 855
+      },
+      "model": "modelengine:grinch/hat"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 856
+      },
+      "model": "modelengine:grinch/hat_tip"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 857
+      },
+      "model": "modelengine:grinch/hat_tip/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 858
+      },
+      "model": "modelengine:grinch/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 859
+      },
+      "model": "modelengine:grinch/head/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 860
+      },
+      "model": "modelengine:grinch/head/2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 861
+      },
+      "model": "modelengine:grinch/left_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 862
+      },
+      "model": "modelengine:grinch/left_leg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 863
+      },
+      "model": "modelengine:grinch/pompom"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 864
+      },
+      "model": "modelengine:grinch/right_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 865
+      },
+      "model": "modelengine:grinch/right_leg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 866
+      },
+      "model": "modelengine:grinch_minion/body"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 867
+      },
+      "model": "modelengine:grinch_minion/gift_carry"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 868
+      },
+      "model": "modelengine:grinch_minion/gift_carry/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 869
+      },
+      "model": "modelengine:grinch_minion/gift_carry/2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 870
+      },
+      "model": "modelengine:grinch_minion/hat"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 871
+      },
+      "model": "modelengine:grinch_minion/hat_tip"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 872
+      },
+      "model": "modelengine:grinch_minion/hat_tip/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 873
+      },
+      "model": "modelengine:grinch_minion/head"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 874
+      },
+      "model": "modelengine:grinch_minion/head/1"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 875
+      },
+      "model": "modelengine:grinch_minion/head/2"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 876
+      },
+      "model": "modelengine:grinch_minion/left_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 877
+      },
+      "model": "modelengine:grinch_minion/left_leg"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 878
+      },
+      "model": "modelengine:grinch_minion/pompom"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 879
+      },
+      "model": "modelengine:grinch_minion/right_arm"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 880
+      },
+      "model": "modelengine:grinch_minion/right_leg"
     }
   ],
   "parent": "minecraft:item/generated",
